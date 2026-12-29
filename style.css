@@ -595,6 +595,12 @@ body {
 }
 
 
+
+/* Add clear spacing between consecutive project cards */
+.project-card + .project-card {
+    margin-top: 30px;
+}
+
 /* =========================================
    EXPERIENCE
 ========================================= */
